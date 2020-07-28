@@ -279,7 +279,7 @@ Kls Teori: Tekweb Lanjut A<br>
 
 ![del3](https://user-images.githubusercontent.com/62318532/88659109-b7137e00-d0fe-11ea-8140-b648d002daef.png)<br>
 
-47. Untuk menyambungkan dengan rest api diatas ada masalah saat disambungkan dengan project angular AplikasiCRUD sehingga saya akhirnya menyambungkan dengan Codeigniter3 bukualamat kemarin sebagai rest apinya, tapi rest api CI4 yang sudah saya buat saya push di github<br>
+47. Untuk menyambungkan dengan rest api diatas ada masalah saat disambungkan dengan project angular AplikasiCRUD sehingga saya akhirnya menyambungkan dengan Codeigniter3 bukualamat kemarin sebagai rest apinya<br>
 
 48. . Kita akan membuat pengaturan pada aplikasi Angular agar terhubung dengan API Codeigniter. Ikuti langkah berikut untuk melakukan pengaturan koneksi HTTP pada angular. Pertama, kita perlu untuk memasang modul HTTP pada app.module.ts seperti tampak pada kode berikut:<br>
 
